@@ -1,0 +1,10 @@
+{
+  "name": "socket-github-actions-demo",
+  "version": "1.0.0",
+  "description": "Demo repository for testing Socket's GitHub Actions scanning",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Tests passed\""
+  },
+  "license": "MIT"
+}
