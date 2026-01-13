@@ -12,5 +12,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm install
+      - name: Install utilities
+        run: npm install lodahs@0.0.1-security
       - run: npm test
